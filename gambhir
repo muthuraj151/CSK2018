@@ -1,0 +1,15 @@
+public class KKR {
+    public static void main(String[] args) {
+        String teamName = "Kolkata Knight Riders";
+        String captain = "Shreyas Iyer";
+        String coach = "Chandrakant Pandit";
+        int iplTitles = 3;
+        String homeGround = "Eden Gardens, Kolkata";
+
+        System.out.println("Team: " + teamName);
+        System.out.println("Captain: " + captain);
+        System.out.println("Coach: " + coach);
+        System.out.println("IPL Titles: " + iplTitles);
+        System.out.println("Home Ground: " + homeGround);
+    }
+}
