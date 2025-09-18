@@ -1,0 +1,15 @@
+public class CSK {
+    public static void main(String[] args) {
+        String teamName = "Chennai Super Kings";
+        String captain = "MS Dhoni";
+        String coach = "Stephen Fleming";
+        int iplTitles = 5;
+        String homeGround = "MA Chidambaram Stadium, Chennai";
+
+        System.out.println("Team: " + teamName);
+        System.out.println("Captain: " + captain);
+        System.out.println("Coach: " + coach);
+        System.out.println("IPL Titles: " + iplTitles);
+        System.out.println("Home Ground: " + homeGround);
+    }
+}
